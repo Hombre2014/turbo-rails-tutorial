@@ -106,7 +106,7 @@ GEM
       reline (>= 0.3.8)
     drb (2.2.3)
     erb (6.1.0)
-    error_highlight (0.7.2)
+    error_highlight (0.7.3)
     erubi (1.13.1)
     globalid (1.4.0)
       activesupport (>= 6.1)
