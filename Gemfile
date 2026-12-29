@@ -66,5 +66,5 @@ group :test do
 end
 
 gem "simple_form", "~> 5.4.1"
-gem "nokogiri", "~> 1.19.7"
+gem "nokogiri", "~> 1.19.8"
 gem 'rdoc'
